@@ -1,0 +1,25 @@
+{
+  "preferred_areas": [
+    {"id": 59, "name": "主馆-二层-二层北"},
+    "主馆-二层-二层南"
+  ],
+  "fallback_any_area": false,
+  "fallback_premises": "主馆",
+  "date": "latest",
+  "mode": "auto",
+  "preferred_seats": [],
+  "fallback_any": true,
+  "start_time": "",
+  "end_time": "",
+  "open_time": "07:00:00",
+  "lead_ms": 150,
+  "open_retries": 12,
+  "retry_interval": 0.25,
+  "interval": 1.5,
+  "max_attempts": 0,
+  "snipe_on_fail": true,
+  "replace_existing": false,
+  "token": "",
+  "username": "",
+  "password": ""
+}
